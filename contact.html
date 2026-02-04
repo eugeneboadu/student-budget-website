@@ -1,0 +1,77 @@
+<!doctype html>
+<!-- Contact / Advice Page -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact & Advice</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-container">
+        <h1 class="site-title">Student Budget &amp; Expense Awareness</h1>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="tips.html" class="nav-link">Budget Tips</a>
+          <a href="budget.html" class="nav-link">Sample Budget</a>
+          <a href="contact.html" class="nav-link">Contact / Advice</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="page-intro">
+        <h2>Stay Informed — Spend Wisely</h2>
+        <p>
+          Small, consistent choices build long-term financial confidence. If you
+          need a starting point: track one week of spending and set a tiny goal.
+        </p>
+      </section>
+
+      <section class="contact-form">
+        <h3>Get in touch</h3>
+        <!-- Simple HTML form — does not submit to a server -->
+        <form action="#" method="post">
+          <label for="name">Name</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Your name"
+            required
+          />
+
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="you@example.com"
+            required
+          />
+
+          <label for="message">Message</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="5"
+            placeholder="Ask for tips or share your story"
+            required
+          ></textarea>
+
+          <p class="form-note">
+            This form is for demonstration only and does not send messages.
+          </p>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; 2026 Student Budget &amp; Expense Awareness.</p>
+      </div>
+    </footer>
+  </body>
+</html>

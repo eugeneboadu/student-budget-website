@@ -1,0 +1,155 @@
+<!doctype html>
+<!-- Sample Student Budget Page -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sample Student Budget</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-container">
+        <h1 class="site-title">Student Budget &amp; Expense Awareness</h1>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="tips.html" class="nav-link">Budget Tips</a>
+          <a href="budget.html" class="nav-link">Sample Budget</a>
+          <a href="contact.html" class="nav-link">Contact / Advice</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="page-intro">
+        <h2>Sample Monthly Student Budget</h2>
+        <p>
+          <span class="money">GHS 9,600</span>
+          realistically.
+        </p>
+      </section>
+
+      <section class="budget-sample">
+        <!-- Sample income -->
+        <div class="income">
+          <strong>Monthly Income:</strong>
+          <span class="money">$800</span>
+        </div>
+
+            <tr>
+              <td>Food</td>
+              <td>GHS 2,400</td>
+            </tr>
+            <tr>
+              <td>Transport</td>
+              <td>GHS 600</td>
+            </tr>
+            <tr>
+              <td>Data / Internet</td>
+              <td>GHS 240</td>
+            </tr>
+            <tr>
+              <td>Rent / Hostel</td>
+              <td>GHS 4,200</td>
+            </tr>
+            <tr>
+              <td>Savings</td>
+              <td>GHS 1,200</td>
+            </tr>
+            </tr>
+            <tr>
+            <tr>
+              <th>Total expenses</th>
+              <th>GHS 8,640</th>
+            </tr>
+            <tr>
+              <th>Remaining balance</th>
+              <th>GHS 960</th>
+            </tr>
+          <tfoot>
+            <tr>
+              <th>Total expenses</th>
+              <th>$720</th>
+            </tr>
+            <tr>
+              <th>Remaining balance</th>
+              <th>$80</th>
+            </tr>
+          </tfoot>
+        </table>
+          <p class="note">Enter your available money (in GHS) and follow the simple steps below to allocate your budget. If you have amounts in USD, a quick conversion note is provided.</p>
+        <p class="note">
+          Numbers are illustrative — adjust categories and amounts to fit your
+          situation.
+            <input type="text" id="available" name="available" placeholder="e.g. 9600" />
+        <!-- Budget worksheet (HTML-only) -->
+        <section class="budget-worksheet">
+          <h3>Budget Worksheet & Currency Conversion</h3>
+          <!-- Note: No JavaScript is used. The form is for guidance and manual calculation. -->
+          <p class="note">
+            Enter your available money and follow the simple steps below to
+            allocate your budget and convert to Ghanaian cedis (GHS).
+          </p>
+
+          <form class="worksheet-form" action="#" method="get">
+            <label for="available">Available amount</label>
+            <input
+              type="text"
+              id="available"
+              name="available"
+              placeholder="e.g. 800 USD or 9600 GHS"
+            />
+
+            <label for="currency">Currency</label>
+            <select id="currency" name="currency">
+              <option value="USD">USD (US dollars)</option>
+              <option value="GHS">GHS (Ghanaian cedi)</option>
+            </select>
+
+            <p class="form-note">
+              Example exchange rate used for guidance:
+              <strong>1 USD = 12 GHS</strong>. Replace with current rate as
+              needed.
+            </p>
+
+            <h4>How to convert</h4>
+            <p>
+              To convert USD to cedis:
+              <span class="math">$\text{GHS} = \text{USD} \times 12$</span>.
+            </p>
+            <p>
+              Example: For <strong>$800</strong> →
+              <strong>$800 \times 12 = 9,600 GHS</strong>.
+            </p>
+
+            <h4>Suggested allocation (percentages)</h4>
+            <ul>
+              <li>Food: 25%</li>
+              <li>Transport: 6%</li>
+              <li>Data / Internet: 3%</li>
+              <li>Rent / Hostel: 44%</li>
+              <li>Savings: 12%</li>
+            </ul>
+
+            <p class="note">
+              Manual calculation example (USD): If you have $800, then Food =
+              $800 × 0.25 = $200. In GHS: $200 × 12 = 2,400 GHS.
+            </p>
+
+            <p class="form-note">
+              This worksheet is static — use a calculator or spreadsheet to
+              compute exact allocations. You can copy these percentages into a
+              spreadsheet for automatic calculations.
+            </p>
+          </form>
+        </section>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; 2026 Student Budget &amp; Expense Awareness.</p>
+      </div>
+    </footer>
+  </body>
+</html>
